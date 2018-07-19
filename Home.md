@@ -4,4 +4,4 @@ This wiki provides user and developer documentation for the Magic Lantern part l
 
 Legacy documentation can still be found on the SourceForge wiki at:
 
-[SourceForge Project Wiki](https://sourceforge.net/p/wz-mle/mlewiki/Main_Page/)
+* [SourceForge Project Wiki](https://sourceforge.net/p/wz-mle/mlewiki/Main_Page/)
