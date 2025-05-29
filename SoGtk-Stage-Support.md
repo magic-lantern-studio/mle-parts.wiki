@@ -25,7 +25,9 @@ Build and installation instructions for the Magic Lantern SDK components can be 
 
 # Run CMake
 
-Use _cmake_ to generate a build environment with UNIX Makefiles.
+The GTK+ MleIvStage build environment uses **cmake**. It will check for the Coin, SoGtk and Magic Lantern SDK dependencies.
+
+To generate a build environment with UNIX Makefiles do the following:
 
 ~~~~~
 cd $MLE_HOME/Parts/stages/inventor/build/gtk
