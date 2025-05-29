@@ -1,6 +1,6 @@
 Support for the Inventor SoGtk GUI toolkit has been added for the **MleIvStage** component.
 
->[!INote]
+>[!Note]
 > Currently only GTK+ v2.24.33 is supported on the Ubuntu 22.04 LTS 64-bit Linux platform. Work is in progress to support GTK+ v3.x.
 
 # Dependencies
