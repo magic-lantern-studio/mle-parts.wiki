@@ -1,6 +1,6 @@
 Support for the Inventor SoGtk GUI toolkit has been added for the **MleIvStage** component.
 
->[! Info]
+>[! Information]
 > Currently only GTK+ v2.24.33 is supported on the Ubuntu 22.04 LTS 64-bit platform. Work is in progress to support GTK+ v3.x.
 
 # Dependencies
@@ -32,5 +32,5 @@ cd $MLE_HOME/Parts/stages/inventor/build/gtk
 cmake -Hivstage_runtime -Bivstage_runtime_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX=/opt/MagicLantern -DCMAKE_PREFIX_PATH="/opt/MagicLantern"
 ~~~~~
 
->[! Info]
+>[! Note]
 > To make a Debug version of the build, use **-DCMAKE_BUILD_TYPE=Debug**.
