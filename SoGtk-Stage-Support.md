@@ -1,7 +1,7 @@
 Support for the Inventor SoGtk GUI toolkit has been added for the **MleIvStage** component.
 
->[!Information]
-> Currently only GTK+ v2.24.33 is supported on the Ubuntu 22.04 LTS 64-bit platform. Work is in progress to support GTK+ v3.x.
+>[!INote]
+> Currently only GTK+ v2.24.33 is supported on the Ubuntu 22.04 LTS 64-bit Linux platform. Work is in progress to support GTK+ v3.x.
 
 # Dependencies
 
@@ -13,11 +13,11 @@ The GTK+ _MleIvStage_ implementation has the following dependencies:
 
 ## Coin 4.0
 
-Build and installation instructions can be found on the [Coin project wiki](https://github.com/magic-lantern-studio/coin/wiki/Coin-4.0.0-Build-Instructions-for-Linux).
+Build and installation instructions can be found on the [Coin project](https://github.com/magic-lantern-studio/coin/wiki/Coin-4.0.0-Build-Instructions-for-Linux) wiki.
 
 ## SoGtk 0.1.0
 
-Build and installation instructions can be found on the [SoGtk project wiki](https://github.com/magic-lantern-studio/sogtk/wiki/SoGtk-Build-Environment).
+Build and installation instructions can be found on the [SoGtk project](https://github.com/magic-lantern-studio/sogtk/wiki/SoGtk-Build-Environment) wiki.
 
 ## Magic Lantern SDK
 
@@ -34,3 +34,22 @@ cmake -Hivstage_runtime -Bivstage_runtime_build -G "Unix Makefiles" -DCMAKE_BUIL
 
 >[!Note]
 > To make a Debug version of the build, use **-DCMAKE_BUILD_TYPE=Debug**.
+
+# Build MleIvStage
+
+Build the MleIvStage library, **MleIvStage.so**:
+
+~~~~~
+cd ivstage_runtime_build
+make
+~~~~~
+
+# Install MleIvstage
+
+To install the library, header files and documentation, do the following:
+
+~~~~~
+make install
+~~~~~
+
+The library will be installed in $MLE_ROOT/lib/mle/runtime. The header files will be installed in the $MLE_ROOT/include/mle directory. HTML pages are populated in the $Mle_Root/doc/parts/html directory. The manual pages are installed into $MLE_ROOT/doc/parts/man.
