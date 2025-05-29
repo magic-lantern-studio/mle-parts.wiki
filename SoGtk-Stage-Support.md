@@ -54,4 +54,4 @@ To install the library, header files and documentation, do the following:
 make install
 ~~~~~
 
-The library will be installed in $MLE_ROOT/lib/mle/runtime. The header files will be installed in the $MLE_ROOT/include/mle directory. HTML pages are populated in the $Mle_Root/doc/parts/html directory. The manual pages are installed into $MLE_ROOT/doc/parts/man.
+The library will be installed in _$MLE_ROOT/lib/mle/runtime_. The header files will be installed in the _$MLE_ROOT/include/mle_ directory. HTML pages are populated in the _$MLE_ROOT/doc/parts/html_ directory. The manual pages are installed into _$MLE_ROOT/doc/parts/man_.
