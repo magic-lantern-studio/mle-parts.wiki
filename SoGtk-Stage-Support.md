@@ -29,7 +29,7 @@ Use _cmake_ to generate a build environment with UNIX Makefiles.
 
 ~~~~~
 cd $MLE_HOME/Parts/stages/inventor/build/gtk
-cmake -Hivstage_runtime -Bivstage_runtime_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX=/opt/MagicLantern -DCMAKE_PREFIX_PATH="/opt/MagicLantern"
+cmake -Hivstage_runtime -Bivstage_runtime_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/MagicLantern -DCMAKE_PREFIX_PATH="/opt/MagicLantern"
 ~~~~~
 
 >[!Note]
