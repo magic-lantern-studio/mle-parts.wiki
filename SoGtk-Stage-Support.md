@@ -45,7 +45,9 @@ Project files for the Eclipse IDE can be generated using cmake. Replace the abov
 cmake -Hivstage_runtime -Bivstage_runtime_build -G "Eclipse CDT4 - Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/MagicLantern -DCMAKE_PREFIX_PATH="/opt/MagicLantern"
 ~~~~~
 
-This will generate _.project_ and ._cproject_ files for the Eclipse IDE. To use, import the Eclipse project now located in the _ivstage_runtime_build_ directory. If successful you should see the following project in the "Project Explorer":
+This will generate _.project_ and ._cproject_ files for the Eclipse IDE. To use, import the Eclipse project now located in the _ivstage_runtime_build_ directory. If successful you should see the following project in the "_Project Explorer_":
+
+![MleIvStage-Release Eclipse IDE CMake Project](https://github.com/magic-lantern-studio/mle-parts/blob/master/Parts/stages/inventor/doc/Eclipse-IDE_CMake_MleIvStage-Release_Project_202050530.png)
 
 # Build MleIvStage
 
