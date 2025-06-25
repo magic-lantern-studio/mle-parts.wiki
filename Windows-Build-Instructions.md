@@ -11,7 +11,6 @@ These instructions build the parts libraries for the Magic Lantern Studio SDK an
   * [Build the Magic Lantern SDK Sets](#build-the-magic-lantern-sdk-sets)
   * [Build the Magic Lantern SDK Behavior Packages](#build-the-magic-lantern-sdk-behavior-packages)
   * [Build the Magic Lantern SDK Actors](#build-the-magic-lantern-sdk-actors)
-  * [Build the Magic Lantern Authoring Toolkit](#build-the-magic-lantern-authoring-toolkit)
   * [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages)
 
 # Dependencies
