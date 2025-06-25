@@ -302,5 +302,3 @@ _**MleIvStage.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_  | Inventor Stage (Release 
 _**MleIvStage.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Inventor Stage (Release DLL Symbols)
 _**MleIvStaged.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | Inventor Stage (Debug DLL)
 _**MleIvStaged.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Inventor Stage (Debug DLL Symbols)
-
-* * *
