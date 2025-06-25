@@ -8,6 +8,7 @@ These instructions build the parts libraries for the Magic Lantern Studio SDK an
 * [Visual Studio Build Instructions](#visual-studio-build-instructions)
   * [Build the Magic Lantern SDK MediaRefs](#build-the-magic-lantern-sdk-mediaRefs)
   * [Build the Magic Lantern SDK Roles](#build-the-magic-lantern-sdk-roles)
+  * [Build the Magic Lantern SDK Sets](#build-the-magic-lantern-sdk-sets)
 
 # Dependencies
 
@@ -122,5 +123,50 @@ _**Mle3dRole.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ |Role for 3-dimensional rend
 _**Mle3dRole.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Role for 3-dimensional rendering (Release DLL Symbols) 
 _**Mle3dRoled.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | Role for 3-dimensional rendering (Debug DLL)
 _**Mle3dRoled.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Role for 3-dimensional rendering (Debug DLL Symbols)
+
+* * *
+
+## **Build the Magic Lantern SDK Sets**
+
+These instructions build the Magic Lantern Sets for the Inventor (Rehearsal) platform. 
+
+>[!Note]
+> The _BRender_ platform has been deprecated.
+
+  * Visual Studio 2022 Solution: _"$MLE_ROOT\Parts\sets\win32\build\msvc17\MleSets.sln"_
+  * Visual Studio 2022 Solution: _"$MLE_ROOT\Parts\sets\brender\build\msvc17\MleSets.sln"_ (**Deprecated**)
+  * Visual Studio 2017 Solution: _"$MLE_ROOT\Parts\sets\win32\build\msvc15\MleSets.sln"_ (**Obsolete**)
+  * Visual Studio 2017 Solution: _"$MLE_ROOT\Parts\sets\brender\build\msvc15\MleSets.sln"_ (**Obsolete**)
+  * Visual Studio 2010 Solution: _"$MLE_ROOT\Parts\sets\brender\build\msvc10\MleSets.sln"_ (**Obsolete**)
+  * Visual Studio 2010 Solution: _"$MLE_ROOT\Parts\sets\win32\build\msvc10\MleSets.sln"_ (**Obsolete**)
+  * Visual Studio 2005 Solution: _"$MLE_ROOT\Parts\sets\brender\build\msvc8\MleSets.sln"_ (**Obsolete**)
+  * Visual Studio 2005 Solution: _"$MLE_ROOT\Parts\sets\win32\build\msvc8\MleSets.sln"_ (**Obsolete**)
+  * Visual Studio v6.0 Workspace: _"$MLE_ROOT\Parts\sets\brender\build\msvc6\MleSets.dsw"_ (**Obsolete**) 
+  * Visual Studio v6.0 Workspace: _"$MLE_ROOT\Parts\sets\win32\build\msvc6\MleSets.dsw"_ (**Obsolete**) 
+
+  
+The library components that are built for the BRender platform include 
+
+>[!Note]
+> The _BRender_ platform has been deprecated.
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**brsets.lib**_ | _"$MLE_ROOT\lib64\brender"_ | Magic Lantern Studio SDK (BRender Release - **Deprecated**) 
+_**brsetsd.lib**_ | _"$MLE_ROOT\lib64\brender"_ | Magic Lantern Studio SDK (BRender Debug - **Deprecated**) 
+
+  
+The sets that are built for the Magic Lantern Rehearsal Player include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**Mle2dSet.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | Set for 2-dimensional rendering (Release Dll)
+_**Mle2dSet.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Set for 2-dimensional rendering (Release DLL Symbols) 
+_**Mle2dSetd.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | Set for 2-dimensional rendering (Debug DLL) 
+_**Mle2dSetd.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Set for 2-dimensional rendering (Debug DLL Symbols) 
+_**Mle3dSet.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | Set for 3-dimensional rendering (Release DLL)
+_**Mle3dSet.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Set for 3-dimensional rendering (Release DLL Symbols)
+_**Mle3dSetd.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | Set for 3-dimensional rendering (Debug DLL) 
+_**Mle3dSetd.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Set for 3-dimensional rendering (Debug DLL Symbols) 
 
 * * *
