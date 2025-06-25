@@ -11,6 +11,7 @@ These instructions build the parts libraries for the Magic Lantern Studio SDK an
   * [Build the Magic Lantern SDK Sets](#build-the-magic-lantern-sdk-sets)
   * [Build the Magic Lantern SDK Behavior Packages](#build-the-magic-lantern-sdk-behavior-packages)
   * [Build the Magic Lantern SDK Actors](#build-the-magic-lantern-sdk-actors)
+  * [Build the Magic Lantern Authoring Toolkit](#build-the-magic-lantern-authoring-toolkit)
 
 # Dependencies
 
@@ -242,5 +243,24 @@ _**Mle2dImageActor.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | Image Actor (Release
 _**Mle2dImageActor.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Image Actor (Release DLL Symbols)
 _**Mle2dImageActord.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | Image Actor (Debug DLL)
 _**Mle2dImageActord.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Image Actor (Debug DLL Symbols)
+
+* * *
+
+## **Build the Magic Lantern Authoring Toolkit**
+
+These instructions build the Magic Lantern Studio Authoring Toolkit, ATK, for the Inventor platform. 
+
+  * Visual Studio 2022 Solution: _"$MLE_HOME\ATK\win32\build\msvc15\ATK.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\ATK\win32\build\msvc15\ATK.sln"_ (**Obsolete**
+  * Visual Studio 2010 Solution: _"$MLE_HOME\ATK\win32\build\msvc10\ATK.sln"_ (**Obsolete**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\ATK\win32\build\msvc8\ATK.sln"_ (**Obsolete**)
+  * Visual Studio v6.0 Workspace: _"$MLE_HOME\ATK\win32\build\msvc6\ATK.dsw"_ (**Obsolete**) 
+ 
+The library components that are built include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**mleatk.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern Studio ATK (Release) 
+_**mleatkd.lib**_ |  _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern Studio ATK (Debug) 
 
 * * *
