@@ -9,6 +9,7 @@ These instructions build the parts libraries for the Magic Lantern Studio SDK an
   * [Build the Magic Lantern SDK MediaRefs](#build-the-magic-lantern-sdk-mediaRefs)
   * [Build the Magic Lantern SDK Roles](#build-the-magic-lantern-sdk-roles)
   * [Build the Magic Lantern SDK Sets](#build-the-magic-lantern-sdk-sets)
+  * [Build the Magic Lantern SDK Behavior Packages](#build-the-magic-lantern-sdk-behavior-packages)
 
 # Dependencies
 
@@ -168,5 +169,30 @@ _**Mle3dSet.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | Set for 3-dimensional rende
 _**Mle3dSet.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Set for 3-dimensional rendering (Release DLL Symbols)
 _**Mle3dSetd.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | Set for 3-dimensional rendering (Debug DLL) 
 _**Mle3dSetd.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Set for 3-dimensional rendering (Debug DLL Symbols) 
+
+* * *
+
+### **Build the Magic Lantern SDK Behavior Packages**
+
+These instructions build the Magic Lantern Behavior Packages for the BRender platform. 
+
+>[!Note]
+> The _BRender_ platform has been deprecated.
+
+  * Visual Studio 2022 Solution: _"$MLE_HOME\Parts\packages\win32\build\msvc17\MlePackages.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\packages\win32\build\msvc15\MlePackages.sln"_ (**Obsolete**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\packages\win32\build\msvc10\MlePackages.sln"_ (**Obsolete**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\packages\win32\build\msvc8\MlePackages.sln"_ (**Obsolete**)
+  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\packages\win32\build\msvc6\MlePackages.dsw"_ (**Obsolete**) 
+
+  
+The library components that are built include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**pkgs.lib**_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern Studio SDK (Floating-point Release) 
+_**pkgsd.lib**_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern Studio SDK (Floating-point Debug) 
+_**fpkgs.lib**_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern Studio SDK(Fixed-point Release) 
+_**fpkgsd.lib**_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern Studio SDK (Fixed-point Debug) 
 
 * * *
