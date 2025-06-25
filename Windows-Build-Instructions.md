@@ -198,7 +198,7 @@ _**fpkgsd.lib**_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern Studio SDK 
 
 * * *
 
-### **Build the Magic Lantern SDK Actors**
+## **Build the Magic Lantern SDK Actors**
 
 These instructions build the Magic Lantern Actors for the Inventor platform. 
 
