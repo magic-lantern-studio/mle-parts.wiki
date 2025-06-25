@@ -12,6 +12,7 @@ These instructions build the parts libraries for the Magic Lantern Studio SDK an
   * [Build the Magic Lantern SDK Behavior Packages](#build-the-magic-lantern-sdk-behavior-packages)
   * [Build the Magic Lantern SDK Actors](#build-the-magic-lantern-sdk-actors)
   * [Build the Magic Lantern Authoring Toolkit](#build-the-magic-lantern-authoring-toolkit)
+  * [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages)
 
 # Dependencies
 
@@ -262,5 +263,44 @@ Library | Directory Location | Component
 ------- | ------------------ | ---------
 _**mleatk.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern Studio ATK (Release) 
 _**mleatkd.lib**_ |  _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern Studio ATK (Debug) 
+
+* * *
+
+## **Build the Magic Lantern SDK Stages**
+
+These instructions build the Magic Lantern Stages for the Inventor platform. 
+
+  * Visual Studio 2022 Solution: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc17\MleStages.sln"_
+  * Visual Studio 2022 Solution: _"$MLE_HOME\Parts\stages\brender\build\msvc17\MleStages.sln"_ (**Deprecated**)
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc15\MleStages.sln"_ (**Obsolete**)
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\stages\brender\build\msvc15\MleStages.sln"_ (**Obsolete**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\stages\brender\build\msvc10\MleStages.sln"_ (**Obsolete**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc10\MleStages.sln"_ (**Obsolete**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\stages\brender\build\msvc8\MleStages.sln"_ (**Obsolete**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc8\MleStages.sln"_ (**Obsolete**)
+  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\stages\brender\build\msvc6\MleStages.dsw"_ (**Obsolete**) 
+  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc6\MleStages.dsw"_ (**Obsoslete**) 
+  
+The library components that are built for the BRender platform include
+
+>[!Note]
+> The _BRender_ platform has been deprecated.
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**pcstage.lib**_ | _"$MLE_ROOT\lib64\brender"_ | A common stage library for the Win32 platform (BRender Release - **Deprecated**) 
+_**pcstaged.lib**_ | _"$MLE_ROOT\lib64\brender"_ | A common stage library for the Win32 platform (BRender Debug - **Deprecated**) 
+_**brstage.lib**_ | _"$MLE_ROOT\lib64\brender"_ | Magic Lantern Studio SDK (BRender Release - **Deprecated**) 
+_**brstaged.lib**_ | _"$MLE_ROOT\lib64\brender"_ |Magic Lantern Studio SDK (Brender Debug - **Deprecated**) 
+
+  
+The stages that are built for the Magic Lantern Rehearsal Player include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**MleIvStage.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_  | Inventor Stage (Release DLL)
+_**MleIvStage.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Inventor Stage (Release DLL Symbols)
+_**MleIvStaged.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | Inventor Stage (Debug DLL)
+_**MleIvStaged.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Inventor Stage (Debug DLL Symbols)
 
 * * *
