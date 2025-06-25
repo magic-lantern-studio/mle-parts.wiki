@@ -10,6 +10,7 @@ These instructions build the parts libraries for the Magic Lantern Studio SDK an
   * [Build the Magic Lantern SDK Roles](#build-the-magic-lantern-sdk-roles)
   * [Build the Magic Lantern SDK Sets](#build-the-magic-lantern-sdk-sets)
   * [Build the Magic Lantern SDK Behavior Packages](#build-the-magic-lantern-sdk-behavior-packages)
+  * [Build the Magic Lantern SDK Actors](#build-the-magic-lantern-sdk-actors)
 
 # Dependencies
 
@@ -194,5 +195,52 @@ _**pkgs.lib**_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern Studio SDK (F
 _**pkgsd.lib**_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern Studio SDK (Floating-point Debug) 
 _**fpkgs.lib**_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern Studio SDK(Fixed-point Release) 
 _**fpkgsd.lib**_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern Studio SDK (Fixed-point Debug) 
+
+* * *
+
+### **Build the Magic Lantern SDK Actors**
+
+These instructions build the Magic Lantern Actors for the Inventor platform. 
+
+>[!Note]
+> The _BRender_ platform has been deprecated.
+
+  * Visual Studio 2022 Solution: _"$MLE_HOME\Parts\actors\rehearsal\build\msvc17\MleActors.sln"_
+  * Visual Studio 2022 Solution: _"$MLE_HOME\Parts\actors\brender\build\msvc17\MleActors.sln"_ (**Deprecated**)
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\actors\rehearsal\build\msvc15\MleActors.sln"_ (**Obsolete**)
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\actors\brender\build\msvc15\MleActors.sln"_ (**Obsolete**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\actors\brender\build\msvc10\MleActors.sln"_ (**Obsolete**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\actors\rehearsal\build\msvc10\MleActors.sln"_ (**Obsolete**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\actors\brender\build\msvc8\MleActors.sln"_ (**Obsolete**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\actors\rehearsal\build\msvc8\MleActors.sln"_ (**Obsolete**)
+  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\actors\brender\build\msvc6\MleActors.dsw"_ (**Obsolete**) 
+  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\actors\rehearsal\build\msvc6\MleActors.dsw"_ (**Obsolete**) 
+
+  
+The library components that are built include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**actors.lib**_ | _"$MLE_ROOT\lib64\runtime\stdcall"_ | Magic Lantern Studio SDK (Release) 
+_**actors.lib**_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern Studio SDK (Release) 
+_**actorsd.lib**_ | _"$MLE_ROOT\lib64\runtime\stdcall"_ | Magic Lantern Studio SDK (Debug)
+_**actorsd.lib**_  | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern Studio SDK (Debug)
+  
+The actors that are built for the Magic Lantern Rehearsal Player include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**MleEscapeActor.dll**_  | _"$MLE_ROOT\bin64\rehearsal"_ | Escape Key Actor (Release DLL)
+_**MleEscapeActor.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Escape Key Actor (Release DLL Symbols)
+_**MleEscapeActord.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_  | Escape Key Actor (Debug DLL) 
+_**MleEscapeActord.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Escape Key Actor (Debug DLL Symbols) 
+_**Mle3dCameraActor.dl**l_ | _"$MLE_ROOT\bin64\rehearsal"_ | 3D Camera Actor (Release DLL)
+_**Mle3dCameraActor.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ |3D Camera Actor (Release DLL Symbols)
+_**Mle3dCameraActord.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | 3D Camera Actor (Debug DLL)
+_**Mle3dCameraActord.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | 3D Camera Actor (Debug DLL Symbols) 
+_**Mle2dImageActor.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | Image Actor (Release DLL)
+_**Mle2dImageActor.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Image Actor (Release DLL Symbols)
+_**Mle2dImageActord.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | Image Actor (Debug DLL)
+_**Mle2dImageActord.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Image Actor (Debug DLL Symbols)
 
 * * *
