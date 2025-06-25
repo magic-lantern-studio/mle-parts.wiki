@@ -172,9 +172,9 @@ _**Mle3dSetd.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Set for 3-dimensional rend
 
 * * *
 
-### **Build the Magic Lantern SDK Behavior Packages**
+## **Build the Magic Lantern SDK Behavior Packages**
 
-These instructions build the Magic Lantern Behavior Packages for the BRender platform. 
+These instructions build the Magic Lantern Behavior Packages for the Windows platform. 
 
 >[!Note]
 > The _BRender_ platform has been deprecated.
