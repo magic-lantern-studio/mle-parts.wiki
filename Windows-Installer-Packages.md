@@ -1,6 +1,7 @@
 Six installer projects are available for generating MSI packages for the Windows platform.
 
 **mediaref_wix_package**: WIX project used to build Media Reference MSI packages for Release and Debug library artifacts
+**ivrole_wix_package**: WIX project used to build Inventor Role MSI packages for Release and Debug library artifacts
 
 # WIX Project for MSI Packages
 
@@ -25,6 +26,28 @@ Select the **Debug** configuration in Visual Studio 2022 MleMediaRefs Solution. 
 The Debug **mediaref_wix_package.msi** file will be found in the _%MLE_HOME%\Parts\mediaref\rehearsal\build\msvc17\mediaref_wix_package\bin\x64\Debug\en-US_ directory.
 
 ### Install mediaref Debug Package
+
+TBD
+
+***
+
+## Build ivrole Release Package
+
+Select the **Release** configuration in Visual Studio 2022 MleRoles Solution. Build the package by right-clicking on the _ivrole_wix_package_ Visual Studio 2022 project and selecting **Build**. The ivrole Release libraries will be built and the artifacts will be placed into the MSI package.
+
+The Release **ivrole_wix_package.msi** file will be found in the _%MLE_HOME%\Parts\roles\inventor\build\msvc17\ivrole_wix_package\bin\x64\Release\en-US_ directory.
+
+### Install ivrole Release Package
+
+TBD
+
+## Build ivrole Debug Package
+
+Select the **Debug** configuration in Visual Studio 2022 MleRoles Solution. Build the package by right-clicking on the _ivrole_wix_package_ Visual Studio 2022 project and selecting **Build**. The ivrole Debug libraries will be built and the artifacts will be placed into the MSI package.
+
+The Debug **ivrole_wix_package.msi** file will be found in the _%MLE_HOME%\Parts\roles\inventor\build\msvc17\ivrole_wix_package\bin\x64\Debug\en-US_ directory.
+
+### Install ivrole Debug Package
 
 TBD
 
