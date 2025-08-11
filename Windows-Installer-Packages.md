@@ -1,8 +1,9 @@
 Six installer projects are available for generating MSI packages for the Windows platform.
 
-**mediaref_wix_package**: WIX project used to build Media Reference MSI packages for Release and Debug library artifacts
-**ivrole_wix_package**: WIX project used to build Inventor Role MSI packages for Release and Debug library artifacts (support library)
-**role_wix_package**: WIX project used to build Inventor Role MSI packages for Release and Debug library artifacts (actual roles)
+* **mediaref_wix_package**: WIX project used to build Media Reference MSI packages for Release and Debug library artifacts
+* **ivrole_wix_package**: WIX project used to build Inventor Role MSI packages for Release and Debug library artifacts (support library)
+* **role_wix_package**: WIX project used to build Inventor Role MSI packages for Release and Debug library artifacts (actual roles)
+* **set_wix_package**: WIX project used to build Inventor Set MSI packages for Release and Debug library artifacts
 
 ## Table of Contents
 
@@ -13,6 +14,8 @@ Six installer projects are available for generating MSI packages for the Windows
     * [Build ivrole  Debug Package](#build-ivrole-debug-package)
     * [Build role Release Package](#build-role-release-package)
     * [Build role Debug Package](#build-role-debug-package)
+    * [Build set Release Package](#build-set-release-package)
+    * [Build set Debug Package](#build-set-debug-package)
 
 # WIX Project for MSI Packages
 
@@ -81,6 +84,28 @@ Select the **Debug** configuration in Visual Studio 2022 MleRoles Solution. Buil
 The Debug **role_wix_package.msi** file will be found in the _%MLE_HOME%\Parts\roles\win32\build\msvc17\role_wix_package\bin\x64\Debug\en-US_ directory.
 
 ### Install role Debug Package
+
+TBD
+
+***
+
+## Build set Release Package
+
+Select the **Release** configuration in Visual Studio 2022 MleSets Solution. Build the package by right-clicking on the _set_wix_package_ Visual Studio 2022 project and selecting **Build**. The set Release libraries will be built and the artifacts will be placed into the MSI package.
+
+The Release **set_wix_package.msi** file will be found in the _%MLE_HOME%\Parts\sets\win32\build\msvc17\set_wix_package\bin\x64\Release\en-US_ directory.
+
+### Install set Release Package
+
+TBD
+
+## Build set Debug Package
+
+Select the **Debug** configuration in Visual Studio 2022 MleSets Solution. Build the package by right-clicking on the _set_wix_package_ Visual Studio 2022 project and selecting **Build**. The set Debug libraries will be built and the artifacts will be placed into the MSI package.
+
+The Debug **set_wix_package.msi** file will be found in the _%MLE_HOME%\Parts\sets\win32\build\msvc17\set_wix_package\bin\x64\Debug\en-US_ directory.
+
+### Install set Debug Package
 
 TBD
 
