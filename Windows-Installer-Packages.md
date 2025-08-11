@@ -24,6 +24,8 @@ Select the **Debug** configuration in Visual Studio 2022 MleMediaRefs Solution. 
 
 The Debug **mediaref_wix_package.msi** file will be found in the _%MLE_HOME%\Parts\mediaref\rehearsal\build\msvc17\mediaref_wix_package\bin\x64\Debug\en-US_ directory.
 
-### Install meidaref Debug Package
+### Install mediaref Debug Package
 
 TBD
+
+***
