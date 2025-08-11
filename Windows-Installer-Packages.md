@@ -136,3 +136,25 @@ The Debug **stage_wix_package.msi** file will be found in the _%MLE_HOME%\Parts\
 ### Install stage Debug Package
 
 TBD
+
+***
+
+## Build actor Release Package
+
+Select the **Release** configuration in Visual Studio 2022 MleActors Solution. Build the package by right-clicking on the _actor_wix_package_ Visual Studio 2022 project and selecting **Build**. The actor Release libraries will be built and the artifacts will be placed into the MSI package.
+
+The Release **actor_wix_package.msi** file will be found in the _%MLE_HOME%\Parts\actors\rehearsal\build\msvc17\actor_wix_package\bin\x64\Release\en-US_ directory.
+
+### Install actor Release Package
+
+TBD
+
+## Build actor Debug Package
+
+Select the **Debug** configuration in Visual Studio 2022 MleActors Solution. Build the package by right-clicking on the _actor_wix_package_ Visual Studio 2022 project and selecting **Build**. The actor Debug libraries will be built and the artifacts will be placed into the MSI package.
+
+The Debug **actor_wix_package.msi** file will be found in the _%MLE_HOME%\Parts\actors\rehearsal\build\msvc17\actor_wix_package\bin\x64\Debug\en-US_ directory.
+
+### Install actor Debug Package
+
+TBD
