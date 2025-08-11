@@ -12,7 +12,7 @@ Six installer projects are available for generating MSI packages for the Windows
     * [Build ivrole Release Package](#build-ivrole-release-package)
     * [Build ivrole  Debug Package](#build-ivrole-debug-package)
     * [Build role Release Package](#build-role-release-package)
-    * [Build role Debug Package](#build-rolef-debug-package)
+    * [Build role Debug Package](#build-role-debug-package)
 
 # WIX Project for MSI Packages
 
