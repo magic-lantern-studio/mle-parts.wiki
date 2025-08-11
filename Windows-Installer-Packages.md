@@ -1,7 +1,18 @@
 Six installer projects are available for generating MSI packages for the Windows platform.
 
 **mediaref_wix_package**: WIX project used to build Media Reference MSI packages for Release and Debug library artifacts
-**ivrole_wix_package**: WIX project used to build Inventor Role MSI packages for Release and Debug library artifacts
+**ivrole_wix_package**: WIX project used to build Inventor Role MSI packages for Release and Debug library artifacts (support library)
+**role_wix_package**: WIX project used to build Inventor Role MSI packages for Release and Debug library artifacts (actual roles)
+
+## Table of Contents
+
+  * [WIX Project for MSI Packages](#wix-project-for-msi-packages)
+    * [Build mediareaf Release Package](#build-mediaref-release-package)
+    * [Build mediareaf Debug Package](#build-mediaref-debug-package)
+    * [Build ivrole Release Package](#build-ivrole-release-package)
+    * [Build ivrole  Debug Package](#build-ivrole-debug-package)
+    * [Build role Release Package](#build-role-release-package)
+    * [Build role Debug Package](#build-rolef-debug-package)
 
 # WIX Project for MSI Packages
 
