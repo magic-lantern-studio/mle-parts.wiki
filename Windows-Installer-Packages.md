@@ -52,3 +52,25 @@ The Debug **ivrole_wix_package.msi** file will be found in the _%MLE_HOME%\Parts
 TBD
 
 ***
+
+## Build role Release Package
+
+Select the **Release** configuration in Visual Studio 2022 MleRoles Solution. Build the package by right-clicking on the _role_wix_package_ Visual Studio 2022 project and selecting **Build**. The role Release libraries will be built and the artifacts will be placed into the MSI package.
+
+The Release **role_wix_package.msi** file will be found in the _%MLE_HOME%\Parts\roles\win32\build\msvc17\role_wix_package\bin\x64\Release\en-US_ directory.
+
+### Install role Release Package
+
+TBD
+
+## Build role Debug Package
+
+Select the **Debug** configuration in Visual Studio 2022 MleRoles Solution. Build the package by right-clicking on the _role_wix_package_ Visual Studio 2022 project and selecting **Build**. The role Debug libraries will be built and the artifacts will be placed into the MSI package.
+
+The Debug **role_wix_package.msi** file will be found in the _%MLE_HOME%\Parts\roles\win32\build\msvc17\role_wix_package\bin\x64\Debug\en-US_ directory.
+
+### Install role Debug Package
+
+TBD
+
+***
