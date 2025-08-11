@@ -4,6 +4,8 @@ Six installer projects are available for generating MSI packages for the Windows
 * **ivrole_wix_package**: WIX project used to build Inventor Role MSI packages for Release and Debug library artifacts (support library)
 * **role_wix_package**: WIX project used to build Inventor Role MSI packages for Release and Debug library artifacts (actual roles)
 * **set_wix_package**: WIX project used to build Inventor Set MSI packages for Release and Debug library artifacts
+* **stage_wix_package**: WIX project used to build Rehearsal Stage MSI packages for Release and Debug library artifacts
+* **actor_wix_package**: WIX project used to build Actor MSI packages for Release and Debug library artifacts
 
 ## Table of Contents
 
@@ -16,6 +18,10 @@ Six installer projects are available for generating MSI packages for the Windows
     * [Build role Debug Package](#build-role-debug-package)
     * [Build set Release Package](#build-set-release-package)
     * [Build set Debug Package](#build-set-debug-package)
+    * [Build stage Release Package](#build-stage-release-package)
+    * [Build stage Debug Package](#build-stage-debug-package)
+    * [Build actor Release Package](#build-actor-release-package)
+    * [Build actor Debug Package](#build-actor-debug-package)
 
 # WIX Project for MSI Packages
 
@@ -110,3 +116,23 @@ The Debug **set_wix_package.msi** file will be found in the _%MLE_HOME%\Parts\se
 TBD
 
 ***
+
+## Build stage Release Package
+
+Select the **Release** configuration in Visual Studio 2022 MleStages Solution. Build the package by right-clicking on the _stage_wix_package_ Visual Studio 2022 project and selecting **Build**. The stage Release libraries will be built and the artifacts will be placed into the MSI package.
+
+The Release **stage_wix_package.msi** file will be found in the _%MLE_HOME%\Parts\stages\rehearsal\build\msvc17\stage_wix_package\bin\x64\Release\en-US_ directory.
+
+### Install stage Release Package
+
+TBD
+
+## Build stage Debug Package
+
+Select the **Debug** configuration in Visual Studio 2022 MleStages Solution. Build the package by right-clicking on the _stage_wix_package_ Visual Studio 2022 project and selecting **Build**. The stage Debug libraries will be built and the artifacts will be placed into the MSI package.
+
+The Debug **stage_wix_package.msi** file will be found in the _%MLE_HOME%\Parts\stages\rehearsal\build\msvc17\stage_wix_package\bin\x64\Debug\en-US_ directory.
+
+### Install stage Debug Package
+
+TBD
