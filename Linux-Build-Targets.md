@@ -34,7 +34,7 @@ Currently there is a single Makefile target for building the Magic Lantern roles
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-| _**roles_rehearsal**_ | libivroles.so, libivroles.a | $MLE_HOME/Parts/roles/inventor/build/linux/ivroles/.libs | **Build the libivroles library** |
+| _**roles_rehearsal**_ | libivroles.so, libivroles.a | $MLE_HOME/Parts/roles/inventor/build/linux/ivrole_rehearsal/ivroles/.libs | **Build the libivroles library** |
 | | Mle2dRole.so, Mle2dRole.a | $MLE_HOME/Parts/roles/inventor/build/linux/ivrole_rehearsal/MleIv2dRole/.libs | **Build the Mle2dRole library** |
 | | Mle2dImageRole.so, Mle2dImageRole.a | $MLE_HOME/Parts/roles/inventor/build/linux/ivrole_rehearsal/MleIv2dImgRole/.libs | **Build the Mle2dImageRole library** |
 | | Mle3dRole.so, Mle3dRole.a | $MLE_HOME/Parts/roles/inventor/build/linux/ivrole_rehearsal/MleIv3dRole/.libs | **Build the Mle3dRole library** |
