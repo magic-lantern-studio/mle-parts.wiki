@@ -11,6 +11,10 @@ This page encapsulates the build targets for the Linux platform. The top-level M
   * [Mediaref rehearsal Targets](#mediaref-rehearsal-targets)
   * [Mediaref runtime Targets](#mediaref-runtime-targets)
   * [Mediaref inventor Targets](#mediaref-inventor-targets)
+* [Set Targets](#set-targets)
+  * [Set rehearsal Targets](#set-rehearsal-targets)
+  * [Set runtime Targets](#set-runtime-targets)
+  * [Set inventor Targets](#set-inventor-targets)
 
 # Make Instructions
 
@@ -128,8 +132,30 @@ Currently there is a single Makefile target for building the Magic Lantern media
 | | Mle3dTextureMapMediaRef.so, Mle3dTextureMapMeiaRef.a | $MLE_ROOT/lib/inventor | **Install the Mle3dTextureMapMediaref library into $MLE_ROOT** |
 | _**mediarefs_inventor_uninstall**_ | | | **Uninstall the mediaref libraries from $MLE_ROOT** |
 
-### set Targets
+* * *
 
-### stage Targets
+### Set Targets
+# Mediaref Targets
 
-### actor Targets
+Currently there is a single Makefile target for building the Magic Lantern mediarefs for multiple Magic Lantern mastering targets: _rehearsal_, _inventor_, and _runtime_.
+
+## Set rehearsal Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**sets_rehearsal**_ | Mle2dSet.so, Mle2dSet.a | $MLE_HOME/Parts/sets/inventor/build/ivset-rehearsal/Mle2dImageMediaref/.libs | **Build the Mle2dImageMediaref library** |
+| | Mle3dColorMapMediaref.so, Mle3dColorMapMediaref.a | $MLE_HOME/Parts/mediaref/inventor/build/linux/ivmref-rehearsal/Mle3dColorMapMediaref/.libs | **Build the Mle3dColorMapMediaref library** |
+| | Mle3dModelMediaref.so, Mle3dModelMediaref.a | $MLE_HOME/Parts/mediaref/inventor/build/linux/ivmref-rehearsal/Mle3dModelMediaref/.libs | **Build the Mle3dModelMediaref library** |
+| | Mle3dTextureMapMediaref.so, Mle3dTextureMapMediaref.a | $MLE_HOME/Parts/mediaref/inventor/build/linux/ivmref-rehearsal/Mle3dTextureMapMediaref/.libs | **Build the Mle3dTextureMapMediaref library** |
+| _**sets_rehearsal_clean**_ | | | **Clean the set artifacts from the build** |
+| _**sets_rehearsal_install**_ | Mle2dImageMediaref.so, Mle2dImageMediaref.a | $MLE_ROOT/lib/rehearsal | **Install the Mle2dImageMediaref library into $MLE_ROOT** |
+| | Mle3dColorMapMediaRef.so, Mle3dColorMapMeiaRef.a | $MLE_ROOT/lib/rehearsal | **Install the Mle3dColorMapMediaref library into $MLE_ROOT** |
+| | Mle3dModel.so, Mle3dModel.a | $MLE_ROOT/lib/rehearsal | **Install the Mle3dModel library into $MLE_ROOT** |
+| | Mle3dTextureMapMediaRef.so, Mle3dTextureMapMeiaRef.a | $MLE_ROOT/lib/rehearsal | **Install the Mle3dTextureMapMediaref library into $MLE_ROOT** |
+| _**sets_rehearsal_uninstall**_ | | | **Uninstall the set libraries from $MLE_ROOT** |
+
+* * *
+
+### Stage Targets
+
+### Actor Targets
