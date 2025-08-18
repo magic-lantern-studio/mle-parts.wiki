@@ -1,5 +1,11 @@
 This page encapsulates the build targets for the Linux platform. The top-level Makefile for Linux can be found in the directory, _$MLE_HOME/build/linux_.
 
+## Table of Contents
+
+* [Make Instructions](#make-instructions)
+* [role Targets](#role-targets)
+* [mediaref Targets](#mediaref-targets)
+
 # Make Instructions
 
 Use the following:
@@ -35,7 +41,7 @@ Currently there is a single Makefile target for building the Magic Lantern roles
 
 # mediaref Targets
 
-Currently there is a single Makefile target for building the Magic Lantern roles for multiple Magic Lantern mastering targets: _rehearsal_, _inventor_, and _runtime_.
+Currently there is a single Makefile target for building the Magic Lantern mediarefs for multiple Magic Lantern mastering targets: _rehearsal_, _inventor_, and _runtime_.
 
 ## inventor Targets
 
