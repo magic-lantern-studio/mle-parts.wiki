@@ -26,6 +26,8 @@ where **<target>** is one of the supported targets listed below. For example
 make roles
 ~~~~~
 
+* * *
+
 # Role Targets
 
 Currently there is a single Makefile target for building the Magic Lantern roles for multiple Magic Lantern mastering targets: _rehearsal_, _inventor_, and _runtime_.
@@ -75,6 +77,8 @@ Currently there is a single Makefile target for building the Magic Lantern roles
 | | Mle3dRole.so, Mle3dRole.a | $MLE_ROOT/lib/inventor | **Install the Mle3dRole library into $MLE_ROOT** |
 | _**roles_inventor_uninstall**_ | | | **Uninstall the libivroles library from $MLE_ROOT** |
 
+* * *
+
 # Mediaref Targets
 
 Currently there is a single Makefile target for building the Magic Lantern mediarefs for multiple Magic Lantern mastering targets: _rehearsal_, _inventor_, and _runtime_.
@@ -93,6 +97,21 @@ Currently there is a single Makefile target for building the Magic Lantern media
 | | Mle3dModel.so, Mle3dModel.a | $MLE_ROOT/lib/rehearsal | **Install the Mle3dModel library into $MLE_ROOT** |
 | | Mle3dTextureMapMediaRef.so, Mle3dTextureMapMeiaRef.a | $MLE_ROOT/lib/rehearsal | **Install the Mle3dTextureMapMediaref library into $MLE_ROOT** |
 | _**mediarefs_rehearsal_uninstall**_ | | | **Uninstall the mediaref libraries from $MLE_ROOT** |
+
+## Mediaref runtime Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**mediarefs_runtime**_ | Mle2dImageMediaref.so, Mle2dImageMediaref.a | $MLE_HOME/Parts/mediaref/inventor/build/linux/ivmref-runtime/Mle2dImageMediaref/.libs | **Build the Mle2dImageMediaref library** |
+| | Mle3dColorMapMediaref.so, Mle3dColorMapMediaref.a | $MLE_HOME/Parts/mediaref/inventor/build/linux/ivmref-runtime/Mle3dColorMapMediaref/.libs | **Build the Mle3dColorMapMediaref library** |
+| | Mle3dModelMediaref.so, Mle3dModelMediaref.a | $MLE_HOME/Parts/mediaref/inventor/build/linux/ivmref-runtime/Mle3dModelMediaref/.libs | **Build the Mle3dModelMediaref library** |
+| | Mle3dTextureMapMediaref.so, Mle3dTextureMapMediaref.a | $MLE_HOME/Parts/mediaref/inventor/build/linux/ivmref-runtime/Mle3dTextureMapMediaref/.libs | **Build the Mle3dTextureMapMediaref library** |
+| _**mediarefs_runtime_clean**_ | | | **Clean the mediaref artifacts from the build** |
+| _**mediarefs_runtime_install**_ | Mle2dImageMediaref.so, Mle2dImageMediaref.a | $MLE_ROOT/lib/rehearsal | **Install the Mle2dImageMediaref library into $MLE_ROOT** |
+| | Mle3dColorMapMediaRef.so, Mle3dColorMapMeiaRef.a | $MLE_ROOT/lib/runtime | **Install the Mle3dColorMapMediaref library into $MLE_ROOT** |
+| | Mle3dModel.so, Mle3dModel.a | $MLE_ROOT/lib/runtime | **Install the Mle3dModel library into $MLE_ROOT** |
+| | Mle3dTextureMapMediaRef.so, Mle3dTextureMapMeiaRef.a | $MLE_ROOT/lib/runtime | **Install the Mle3dTextureMapMediaref library into $MLE_ROOT** |
+| _**mediarefs_runtime_uninstall**_ | | | **Uninstall the mediaref libraries from $MLE_ROOT** |
 
 ## Mediaref inventor Targets
 
