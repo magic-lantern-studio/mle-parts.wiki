@@ -3,10 +3,10 @@ This page encapsulates the build targets for the Linux platform. The top-level M
 ## Table of Contents
 
 * [Make Instructions](#make-instructions)
-* [role Targets](#role-targets)
-  * [rehearsal Targets](#rehearsal-targets)
-  * [runtime Targets](#runtime-targets)
-  * [inventor Targets](#inventor-targets)
+* [Role Targets](#role-targets)
+  * [Role rehearsal Targets](#role-ehearsal-targets)
+  * [Role runtime Targets](#role-untime-targets)
+  * [Role inventor Targets](#role-inventor-targets)
 * [mediaref Targets](#mediaref-targets)
 
 # Make Instructions
@@ -23,11 +23,11 @@ where **<target>** is one of the supported targets listed below. For example
 make roles
 ~~~~~
 
-# role Targets
+# Role Targets
 
 Currently there is a single Makefile target for building the Magic Lantern roles for multiple Magic Lantern mastering targets: _rehearsal_, _inventor_, and _runtime_.
 
-## rehearsal Targets
+## Role rehearsal Targets
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -42,7 +42,7 @@ Currently there is a single Makefile target for building the Magic Lantern roles
 | | Mle3dRole.so, Mle3dRole.a | $MLE_ROOT/lib/rehearsal | **Install the Mle3dRole library into $MLE_ROOT** |
 | _**roles_inventor_uninstall**_ | | | **Uninstall the libivroles library from $MLE_ROOT** |
 
-## inventor Targets
+## Role inventor Targets
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
