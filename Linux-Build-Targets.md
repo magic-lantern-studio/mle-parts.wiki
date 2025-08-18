@@ -143,7 +143,7 @@ Currently there is a single Makefile target for building the Magic Lantern sets 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**sets_rehearsal**_ | Mle2dSet.so, Mle2dSet.a | $MLE_HOME/Parts/sets/inventor/build/ivset-rehearsal/Iv2dSet/.libs | **Build the Mle2dSet library** |
-| | Mle3dSet.so, Mle3dSet.a | $MLE_HOME/Parts/sets/inventor/build/ivset-rehearsal/Mle3dSet/.libs | **Build the Mle3dSetlibrary** |
+| | Mle3dSet.so, Mle3dSet.a | $MLE_HOME/Parts/sets/inventor/build/ivset-rehearsal/Iv3dSet/.libs | **Build the Mle3dSet library** |
 | _**sets_rehearsal_clean**_ | | | **Clean the set artifacts from the build** |
 | _**sets_rehearsal_install**_ | Mle2dSet.so, Mle2dSet.a | $MLE_ROOT/lib/rehearsal | **Install the Mle2dSet library into $MLE_ROOT** |
 | | Mle3dSet.so, Mle3dSet.a | $MLE_ROOT/lib/rehearsal | **Install the Mle3dSet library into $MLE_ROOT** |
