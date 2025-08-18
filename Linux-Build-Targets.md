@@ -64,10 +64,10 @@ Currently there is a single Makefile target for building the Magic Lantern roles
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-| _**roles_inventor**_ | libivroles.so, libivroles.a | $MLE_HOME/Parts/roles/inventor/build/linux/ivroles/.libs | **Build the libivroles library** |
+| _**roles_inventor**_ | libivroles.so, libivroles.a | $MLE_HOME/Parts/roles/inventor/build/linux/ivrole-inventor/MleIv2dRole/.libs	/ivroles/.libs | **Build the libivroles library** |
 | | Mle2dRole.so, Mle2dRole.a | $MLE_HOME/Parts/roles/inventor/build/linux/MleIv2dRole/inventor/.libs | **Build the Mle2dRole library** |
-| | Mle2dImageRole.so, Mle2dImageRole.a | $MLE_HOME/Parts/roles/inventor/build/linux/MleIv2dImageRole/inventor/.libs | **Build the Mle2dImageRole library** |
-| | Mle3dRole.so, Mle3dRole.a | $MLE_HOME/Parts/roles/inventor/build/linux/MleIv3dRole/inventor/.libs | **Build the Mle3dRole library** |
+| | Mle2dImageRole.so, Mle2dImageRole.a | $MLE_HOME/Parts/roles/inventor/build/linux/ivrole-inventor/MleIv2dImageRole/.libs | **Build the Mle2dImageRole library** |
+| | Mle3dRole.so, Mle3dRole.a | $MLE_HOME/Parts/roles/inventor/build/linux/ivrole-inventor/MleIv3dRole/.libs | **Build the Mle3dRole library** |
 | _**roles_inventor_clean**_ | | | **Clean the libroles artifacts from the build** |
 | _**roles_inventor_install**_ | libivroles.so, libivroles.a | $MLE_ROOT/lib | **Install the libivroles library into $MLE_ROOT** |
 | | Mle2dRole.so, Mle2dRole.a | $MLE_ROOT/lib/inventor | **Install the Mle2dRole library into $MLE_ROOT** |
