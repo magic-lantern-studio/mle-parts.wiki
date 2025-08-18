@@ -4,6 +4,9 @@ This page encapsulates the build targets for the Linux platform. The top-level M
 
 * [Make Instructions](#make-instructions)
 * [role Targets](#role-targets)
+  * [rehearsal Targets](#rehearsal-targets)
+  * [runtime Targets](#runtime-targets)
+  * [inventor Targets](#inventor-targets)
 * [mediaref Targets](#mediaref-targets)
 
 # Make Instructions
@@ -23,6 +26,21 @@ make roles
 # role Targets
 
 Currently there is a single Makefile target for building the Magic Lantern roles for multiple Magic Lantern mastering targets: _rehearsal_, _inventor_, and _runtime_.
+
+## rehearsal Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**roles_rehearsal**_ | libivroles.so, libivroles.a | $MLE_HOME/Parts/roles/rehearsal/build/linux/ivroles/.libs | **Build the libivroles library** |
+| | Mle2dRole.so, Mle2dRole.a | $MLE_HOME/Parts/roles/rehearsal/build/linux/MleIv2dRole/inventor/.libs | **Build the Mle2dRole library** |
+| | Mle2dImageRole.so, Mle2dImageRole.a | $MLE_HOME/Parts/roles/rehearsal/build/linux/MleIv2dImageRole/inventor/.libs | **Build the Mle2dImageRole library** |
+| | Mle3dRole.so, Mle3dRole.a | $MLE_HOME/Parts/roles/rehearsal/build/linux/MleIv3dRole/inventor/.libs | **Build the Mle3dRole library** |
+| _**roles_inventor_clean**_ | | | **Clean the libroles artifacts from the build** |
+| _**roles_inventor_install**_ | libivroles.so, libivroles.a | $MLE_ROOT/lib | **Install the libivroles library into $MLE_ROOT** |
+| | Mle2dRole.so, Mle2dRole.a | $MLE_ROOT/lib/rehearsal | **Install the Mle2dRole library into $MLE_ROOT** |
+| | Mle2dImageRole.so, Mle2dImageRole.a | $MLE_ROOT/lib/rehearsal | **Install the Mle2dImageRole library into $MLE_ROOT** |
+| | Mle3dRole.so, Mle3dRole.a | $MLE_ROOT/lib/rehearsal | **Install the Mle3dRole library into $MLE_ROOT** |
+| _**roles_inventor_uninstall**_ | | | **Uninstall the libivroles library from $MLE_ROOT** |
 
 ## inventor Targets
 
