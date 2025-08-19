@@ -223,6 +223,8 @@ Currently there is a single Makefile target for building the Magic Lantern actor
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**actors_rehearsal**_ | Mle2dImageActor.so, Mle2dImageActor.a | $MLE_HOME/Parts/actors/inventor/build/linux/ivactor-rehearsal/Mle2dImageActor/.libs | **Build the Mle2dImageActor library** |
+| | Mle3dCameraActor.so, Mle3dCameraActor.a | $MLE_HOME/Parts/actors/inventor/build/linux/ivactor-rehearsal/Mle3dCameraActor/.libs | **Build the Mle3dCameraActor library** |
+| | MleEscapeActor.so, MleEscapeActor.a | $MLE_HOME/Parts/actors/inventor/build/linux/ivactor-rehearsal/MleEscapeActor/.libs | **Build the MleEscapeActor library** |
 | _**actors_rehearsal_clean**_ | | | **Clean the actor artifacts from the build** |
 | _**actors_rehearsal_install**_ | Mle2dImageActor.so, Mle2dImageActor.a | $MLE_ROOT/lib/rehearsal | **Install the Mle2dImageActor library into $MLE_ROOT** |
 | | Mle3dCameraActor.so, Mle3dCameraActor.a | $MLE_ROOT/lib/rehearsal | **Install the Mle3dCameraActor library into $MLE_ROOT** |
