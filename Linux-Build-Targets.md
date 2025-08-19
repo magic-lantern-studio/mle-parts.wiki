@@ -15,6 +15,10 @@ This page encapsulates the build targets for the Linux platform. The top-level M
   * [Set rehearsal Targets](#set-rehearsal-targets)
   * [Set runtime Targets](#set-runtime-targets)
   * [Set inventor Targets](#set-inventor-targets)
+* [Stage Targets](#stage-targets)
+  * [Stage rehearsal Targets](#stage-rehearsal-targets)
+  * [Stage runtime Targets](#stage-runtime-targets)
+  * [Stage inventor Targets](#stage-inventor-targets)
 
 # Make Instructions
 
@@ -173,6 +177,19 @@ Currently there is a single Makefile target for building the Magic Lantern sets 
 
 * * *
 
-### Stage Targets
+# Stage Targets
 
-### Actor Targets
+Currently there is a single Makefile target for building the Magic Lantern stages for multiple Magic Lantern mastering targets: _rehearsal_, _inventor_, and _runtime_.
+
+## Stage rehearsal Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**stages_rehearsal**_ | Mle2dSet.so, Mle2dSet.a | $MLE_HOME/Parts/stages/inventor/build/ivstage-rehearsal/IvStage/.libs | **Build the MleIvStage library** |
+| _**stages_rehearsal_clean**_ | | | **Clean the stage artifacts from the build** |
+| _**stages_rehearsal_install**_ | MleIvStage.so, MleIvStage.a | $MLE_ROOT/lib/rehearsal | **Install the MleIvStage library into $MLE_ROOT** |
+| _**stages_rehearsal_uninstall**_ | | | **Uninstall the stage libraries from $MLE_ROOT** |
+
+* * *
+
+# Actor Targets
