@@ -185,10 +185,28 @@ Currently there is a single Makefile target for building the Magic Lantern stage
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-| _**stages_rehearsal**_ | Mle2dSet.so, Mle2dSet.a | $MLE_HOME/Parts/stages/inventor/build/ivstage-rehearsal/IvStage/.libs | **Build the MleIvStage library** |
+| _**stages_rehearsal**_ | MleIvStage.so, MleIvStage.a | $MLE_HOME/Parts/stages/inventor/build/linux/ivstage-rehearsal/IvStage/.libs | **Build the MleIvStage library** |
 | _**stages_rehearsal_clean**_ | | | **Clean the stage artifacts from the build** |
 | _**stages_rehearsal_install**_ | MleIvStage.so, MleIvStage.a | $MLE_ROOT/lib/rehearsal | **Install the MleIvStage library into $MLE_ROOT** |
 | _**stages_rehearsal_uninstall**_ | | | **Uninstall the stage libraries from $MLE_ROOT** |
+
+## Stage runtime Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**stages_runtime**_ | MleIvStage.so, MleIvStage.a | $MLE_HOME/Parts/stages/inventor/build/linux/ivstage-runtime/IvStage/.libs | **Build the MleIvStage library** |
+| _**stages_runtime_clean**_ | | | **Clean the stage artifacts from the build** |
+| _**stages_runtime_install**_ | MleIvStage.so, MleIvStage.a | $MLE_ROOT/lib/rehearsal | **Install the MleIvStage library into $MLE_ROOT** |
+| _**stages_runtime_uninstall**_ | | | **Uninstall the stage libraries from $MLE_ROOT** |
+
+## Stage inventor Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**stages_inventor**_ | MleIvStage.so, MleIvStage.a | $MLE_HOME/Parts/stages/inventor/build/linux/ivstage-inventor/IvStage/.libs | **Build the MleIvStage library** |
+| _**stages_inventor_clean**_ | | | **Clean the stage artifacts from the build** |
+| _**stages_inventor_install**_ | MleIvStage.so, MleIvStage.a | $MLE_ROOT/lib/inventor | **Install the MleIvStage library into $MLE_ROOT** |
+| _**stages_inventor_uninstall**_ | | | **Uninstall the stage libraries from $MLE_ROOT** |
 
 * * *
 
