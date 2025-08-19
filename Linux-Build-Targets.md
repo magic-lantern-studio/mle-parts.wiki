@@ -21,7 +21,7 @@ The top-level Makefile for Linux can be found in the directory, _$MLE_HOME/build
   * [Stage rehearsal Targets](#stage-rehearsal-targets)
   * [Stage runtime Targets](#stage-runtime-targets)
   * [Stage inventor Targets](#stage-inventor-targets)
-* [Actor Targets](#stage-targets)
+* [Actor Targets](#actor-targets)
   * [Actor rehearsal Targets](#actor-rehearsal-targets)
   * [Actor runtime Targets](#actor-runtime-targets)
   * [Actor inventor Targets](#actor-inventor-targets)
