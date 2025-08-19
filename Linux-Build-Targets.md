@@ -1,4 +1,6 @@
-This page encapsulates the build targets for the Linux platform. The top-level Makefile for Linux can be found in the directory, _$MLE_HOME/build/linux_.
+This page encapsulates the build targets for the Linux platform. It includes Makefile targets for Magic Lantern parts, including Actors, Roles, Media References, Sets and Stages.
+
+The top-level Makefile for Linux can be found in the directory, _$MLE_HOME/build/linux_.
 
 ## Table of Contents
 
@@ -230,3 +232,16 @@ Currently there is a single Makefile target for building the Magic Lantern actor
 | | Mle3dCameraActor.so, Mle3dCameraActor.a | $MLE_ROOT/lib/rehearsal | **Install the Mle3dCameraActor library into $MLE_ROOT** |
 | | MleEscapeActor.so, MleEscapeActor.a | $MLE_ROOT/lib/rehearsal | **Install the MleEscapeActor library into $MLE_ROOT** |
 | _**actors_rehearsal_uninstall**_ | | | **Uninstall the actor libraries from $MLE_ROOT** |
+
+## Actor runtime Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**actors_runtime*_ | Mle2dImageActor.so, Mle2dImageActor.a | $MLE_HOME/Parts/actors/inventor/build/linux/ivactor-runtime/Mle2dImageActor/.libs | **Build the Mle2dImageActor library** |
+| | Mle3dCameraActor.so, Mle3dCameraActor.a | $MLE_HOME/Parts/actors/inventor/build/linux/ivactor-runtime/Mle3dCameraActor/.libs | **Build the Mle3dCameraActor library** |
+| | MleEscapeActor.so, MleEscapeActor.a | $MLE_HOME/Parts/actors/inventor/build/linux/ivactor-runtime/MleEscapeActor/.libs | **Build the MleEscapeActor library** |
+| _**actors_runtime_clean**_ | | | **Clean the actor artifacts from the build** |
+| _**actors_runtime_install**_ | Mle2dImageActor.so, Mle2dImageActor.a | $MLE_ROOT/lib/rehearsal | **Install the Mle2dImageActor library into $MLE_ROOT** |
+| | Mle3dCameraActor.so, Mle3dCameraActor.a | $MLE_ROOT/lib/rehearsal | **Install the Mle3dCameraActor library into $MLE_ROOT** |
+| | MleEscapeActor.so, MleEscapeActor.a | $MLE_ROOT/lib/rehearsal | **Install the MleEscapeActor library into $MLE_ROOT** |
+| _**actors_runtime_uninstall**_ | | | **Uninstall the actor libraries from $MLE_ROOT** |
