@@ -149,6 +149,17 @@ Currently there is a single Makefile target for building the Magic Lantern sets 
 | | Mle3dSet.so, Mle3dSet.a | $MLE_ROOT/lib/rehearsal | **Install the Mle3dSet library into $MLE_ROOT** |
 | _**sets_rehearsal_uninstall**_ | | | **Uninstall the set libraries from $MLE_ROOT** |
 
+## Set runtime Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**sets_runtime**_ | Mle2dSet.so, Mle2dSet.a | $MLE_HOME/Parts/sets/inventor/build/ivset-runtime/Iv2dSet/.libs | **Build the Mle2dSet library** |
+| | Mle3dSet.so, Mle3dSet.a | $MLE_HOME/Parts/sets/inventor/build/ivset-runtime/Iv3dSet/.libs | **Build the Mle3dSet library** |
+| _**sets_runtime_clean**_ | | | **Clean the set artifacts from the build** |
+| _**sets_runtime_install**_ | Mle2dSet.so, Mle2dSet.a | $MLE_ROOT/lib/runtime | **Install the Mle2dSet library into $MLE_ROOT** |
+| | Mle3dSet.so, Mle3dSet.a | $MLE_ROOT/lib/runtime | **Install the Mle3dSet library into $MLE_ROOT** |
+| _**sets_runtime_uninstall**_ | | | **Uninstall the set libraries from $MLE_ROOT** |
+
 * * *
 
 ### Stage Targets
