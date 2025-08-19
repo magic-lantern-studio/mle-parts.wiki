@@ -19,6 +19,10 @@ This page encapsulates the build targets for the Linux platform. The top-level M
   * [Stage rehearsal Targets](#stage-rehearsal-targets)
   * [Stage runtime Targets](#stage-runtime-targets)
   * [Stage inventor Targets](#stage-inventor-targets)
+* [Actor Targets](#stage-targets)
+  * [Actor rehearsal Targets](#actor-rehearsal-targets)
+  * [Actor runtime Targets](#actor-runtime-targets)
+  * [Actor inventor Targets](#actor-inventor-targets)
 
 # Make Instructions
 
@@ -211,3 +215,14 @@ Currently there is a single Makefile target for building the Magic Lantern stage
 * * *
 
 # Actor Targets
+
+Currently there is a single Makefile target for building the Magic Lantern actors for multiple Magic Lantern mastering targets: _rehearsal_, _inventor_, and _runtime_.
+
+## Actor rehearsal Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**actors_rehearsal**_ | Mle2dImageActor.so, Mle2dImageactor.a | $MLE_HOME/Parts/actors/inventor/build/linux/actor-rehearsal/IvStage/.libs | **Build the Mle2dImageActor library** |
+| _**actors_rehearsal_clean**_ | | | **Clean the actor artifacts from the build** |
+| _**actors_rehearsal_install**_ | Mle2dImageActor.so, Mle2dImageActor.a | $MLE_ROOT/lib/rehearsal | **Install the Mle2dImageActor library into $MLE_ROOT** |
+| _**actors_rehearsal_uninstall**_ | | | **Uninstall the actor libraries from $MLE_ROOT** |
