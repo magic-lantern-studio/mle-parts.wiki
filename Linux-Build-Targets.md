@@ -237,11 +237,24 @@ Currently there is a single Makefile target for building the Magic Lantern actor
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-| _**actors_runtime*_ | Mle2dImageActor.so, Mle2dImageActor.a | $MLE_HOME/Parts/actors/inventor/build/linux/ivactor-runtime/Mle2dImageActor/.libs | **Build the Mle2dImageActor library** |
+| _**actors_runtime**_ | Mle2dImageActor.so, Mle2dImageActor.a | $MLE_HOME/Parts/actors/inventor/build/linux/ivactor-runtime/Mle2dImageActor/.libs | **Build the Mle2dImageActor library** |
 | | Mle3dCameraActor.so, Mle3dCameraActor.a | $MLE_HOME/Parts/actors/inventor/build/linux/ivactor-runtime/Mle3dCameraActor/.libs | **Build the Mle3dCameraActor library** |
 | | MleEscapeActor.so, MleEscapeActor.a | $MLE_HOME/Parts/actors/inventor/build/linux/ivactor-runtime/MleEscapeActor/.libs | **Build the MleEscapeActor library** |
 | _**actors_runtime_clean**_ | | | **Clean the actor artifacts from the build** |
-| _**actors_runtime_install**_ | Mle2dImageActor.so, Mle2dImageActor.a | $MLE_ROOT/lib/rehearsal | **Install the Mle2dImageActor library into $MLE_ROOT** |
-| | Mle3dCameraActor.so, Mle3dCameraActor.a | $MLE_ROOT/lib/rehearsal | **Install the Mle3dCameraActor library into $MLE_ROOT** |
-| | MleEscapeActor.so, MleEscapeActor.a | $MLE_ROOT/lib/rehearsal | **Install the MleEscapeActor library into $MLE_ROOT** |
+| _**actors_runtime_install**_ | Mle2dImageActor.so, Mle2dImageActor.a | $MLE_ROOT/lib/runtime | **Install the Mle2dImageActor library into $MLE_ROOT** |
+| | Mle3dCameraActor.so, Mle3dCameraActor.a | $MLE_ROOT/lib/runtime| **Install the Mle3dCameraActor library into $MLE_ROOT** |
+| | MleEscapeActor.so, MleEscapeActor.a | $MLE_ROOT/lib/runtime | **Install the MleEscapeActor library into $MLE_ROOT** |
 | _**actors_runtime_uninstall**_ | | | **Uninstall the actor libraries from $MLE_ROOT** |
+
+## Actor inventor Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**actors_inventor**_ | Mle2dImageActor.so, Mle2dImageActor.a | $MLE_HOME/Parts/actors/inventor/build/linux/ivactor-inventor/Mle2dImageActor/.libs | **Build the Mle2dImageActor library** |
+| | Mle3dCameraActor.so, Mle3dCameraActor.a | $MLE_HOME/Parts/actors/inventor/build/linux/ivactor-inventor/Mle3dCameraActor/.libs | **Build the Mle3dCameraActor library** |
+| | MleEscapeActor.so, MleEscapeActor.a | $MLE_HOME/Parts/actors/inventor/build/linux/ivactor-inventor/MleEscapeActor/.libs | **Build the MleEscapeActor library** |
+| _**actors_inventor_clean**_ | | | **Clean the actor artifacts from the build** |
+| _**actors_inventor_install**_ | Mle2dImageActor.so, Mle2dImageActor.a | $MLE_ROOT/lib/inventor | **Install the Mle2dImageActor library into $MLE_ROOT** |
+| | Mle3dCameraActor.so, Mle3dCameraActor.a | $MLE_ROOT/lib/inventor| **Install the Mle3dCameraActor library into $MLE_ROOT** |
+| | MleEscapeActor.so, MleEscapeActor.a | $MLE_ROOT/lib/inventor | **Install the MleEscapeActor library into $MLE_ROOT** |
+| _**actors_inventor_uninstall**_ | | | **Uninstall the actor libraries from $MLE_ROOT** |
