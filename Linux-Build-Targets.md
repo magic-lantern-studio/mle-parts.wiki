@@ -160,7 +160,7 @@ Currently there is a single Makefile target for building the Magic Lantern sets 
 | | Mle3dSet.so, Mle3dSet.a | $MLE_ROOT/lib/runtime | **Install the Mle3dSet library into $MLE_ROOT** |
 | _**sets_runtime_uninstall**_ | | | **Uninstall the set libraries from $MLE_ROOT** |
 
-## Set invnentor Targets
+## Set inventor Targets
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
