@@ -12,6 +12,7 @@ These instructions build the parts libraries for the Magic Lantern Studio SDK an
   * [Build the Magic Lantern SDK Behavior Packages](#build-the-magic-lantern-sdk-behavior-packages)
   * [Build the Magic Lantern SDK Actors](#build-the-magic-lantern-sdk-actors)
   * [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages)
+    * [Rehearsal Stage Dependencies](#rehearsal-stage-dependencies)
 
 # Dependencies
 
@@ -282,3 +283,7 @@ _**MleIvStage.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_  | Inventor Stage (Release 
 _**MleIvStage.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Inventor Stage (Release DLL Symbols)
 _**MleIvStaged.dll**_ | _"$MLE_ROOT\bin64\rehearsal"_ | Inventor Stage (Debug DLL)
 _**MleIvStaged.lib**_ | _"$MLE_ROOT\lib64\rehearsal"_ | Inventor Stage (Debug DLL Symbols)
+
+### Rehearsal Stage Dependencies
+
+The Rehearsal Player Stage has a dependency on the Magic Lantern Authoring Toolkit (ATK). This library needs to be built first before MleIvStage can be built. Instructions for build the ATK can be found at [ATK Windows Build Instructions](https://github.com/magic-lantern-studio/mle-atk/wiki/Windows-Build-Instructions).
