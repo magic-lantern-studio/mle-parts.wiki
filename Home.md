@@ -14,6 +14,8 @@ Legacy documentation can still be found on the SourceForge wiki at:
 
 # Build Status
 
+Here is the continuous integration status for each of the Magic Lantern Parts.
+
 ## Props
 
 Action CI for Ubuntu 24.04 LTS 64-bit: 
@@ -24,4 +26,11 @@ Action CI for Ubuntu 24.04 LTS 64-bit:
 Action CI for Visual Studio 2022: 
 <a href="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-props-windows-msvc17.yml">
   <img src="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-props-windows-msvc17.yml/badge.svg" alt="Props Windows build">
+</a>
+
+## Media References
+
+Action CI for Ubuntu 24.04 LTS 64-bit: 
+<a href="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-mediaref-ubuntu-24.04.yml">
+  <img src="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-mediaref-ubuntu-24.04.yml/badge.svg" alt="Mediaref Ubuntu 24.04 build">
 </a>
