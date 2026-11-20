@@ -12,12 +12,12 @@ Legacy documentation can still be found on the SourceForge wiki at:
 
 ## Props
 
-Action CI for Ubuntu 24.04 LTS 64-bit
+Action CI for Ubuntu 24.04 LTS 64-bit: 
 <a href="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-props-ubuntu-24.04.yml">
   <img src="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-props-ubuntu-24.04.yml/badge.svg" alt="Props Ubuntu 24.04 build">
 </a>
 
-Action CI for Visual Studio 2022
+Action CI for Visual Studio 2022: 
 <a href="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-props-windows-msvc17.yml">
   <img src="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-props-windows-msvc17.yml/badge.svg" alt="Props Windows build">
 </a>
