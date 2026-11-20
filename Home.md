@@ -34,3 +34,7 @@ Action CI for Ubuntu 24.04 LTS 64-bit:
 <a href="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-mediaref-ubuntu-24.04.yml">
   <img src="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-mediaref-ubuntu-24.04.yml/badge.svg" alt="Mediaref Ubuntu 24.04 build">
 </a>
+
+Action CI for Visual Studio 2022:
+<a href="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-mediaref-windows-msvc17.yml"><img src="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-mediaref-windows-msvc17.yml/badge.svg" alt="Mediaref Build (Windows, Visual Studio 2022)">
+</a>
