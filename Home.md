@@ -18,48 +18,48 @@ Here is the continuous integration status for each of the Magic Lantern Parts.
 
 ## Props
 
-Action CI for Ubuntu 24.04 LTS 64-bit: 
+CI for Ubuntu 24.04 LTS 64-bit: 
 <a href="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-props-ubuntu-24.04.yml">
   <img src="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-props-ubuntu-24.04.yml/badge.svg" alt="Props Ubuntu 24.04 build">
 </a>
 
-Action CI for Visual Studio 2022: 
+CI for Visual Studio 2022: 
 <a href="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-props-windows-msvc17.yml">
   <img src="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-props-windows-msvc17.yml/badge.svg" alt="Props Windows build">
 </a>
 
 ## Media References
 
-Action CI for Ubuntu 24.04 LTS 64-bit: 
+CI for Ubuntu 24.04 LTS 64-bit: 
 <a href="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-mediaref-ubuntu-24.04.yml">
   <img src="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-mediaref-ubuntu-24.04.yml/badge.svg" alt="Mediaref Ubuntu 24.04 build">
 </a>
 
-Action CI for Visual Studio 2022:
+CI for Visual Studio 2022:
 <a href="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-mediaref-windows-msvc17.yml"><img src="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-mediaref-windows-msvc17.yml/badge.svg" alt="Mediaref Build (Windows, Visual Studio 2022)">
 </a>
 
 ## Roles
 
-Action CI for Ubuntu 24.04 LTS 64-bit:
+CI for Ubuntu 24.04 LTS 64-bit:
 <a href="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-roles-ubuntu-24.04.yml"><img src="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-roles-ubuntu-24.04.yml/badge.svg" alt="Roles Build (Ubuntu 24.04)">
 </a>
 
 ## Sets
 
-Action CI for Ubuntu 24.04 LTS 64-bit:
+CI for Ubuntu 24.04 LTS 64-bit:
 <a href="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-sets-ubuntu-24.04.yml"><img src="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-sets-ubuntu-24.04.yml/badge.svg" alt="Sets Build (Ubuntu 24.04)">
 </a>
 
 ## Stages
 
-Action CI for Ubuntu 24.04 LTS 64-bit:
+CI for Ubuntu 24.04 LTS 64-bit:
 <a href="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-stages-ubuntu-24.04.yml"><img src="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-stages-ubuntu-24.04.yml/badge.svg" alt="Stages Build (Ubuntu 24.04)">
 </a>
 
 ## Actors
 
-Action CI for Ubuntu 24.04 LTS 64-bit:<a href="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-actors-ubuntu-24.04.yml"><img src="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-actors-ubuntu-24.04.yml/badge.svg" alt="Actors Build (Ubuntu 24.04)"></a>
+CI for Ubuntu 24.04 LTS 64-bit:<a href="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-actors-ubuntu-24.04.yml"><img src="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-actors-ubuntu-24.04.yml/badge.svg" alt="Actors Build (Ubuntu 24.04)"></a>
 
 # Unit Tests
 
