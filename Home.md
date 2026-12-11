@@ -60,3 +60,12 @@ Action CI for Ubuntu 24.04 LTS 64-bit:
 ## Actors
 
 Action CI for Ubuntu 24.04 LTS 64-bit:<a href="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-actors-ubuntu-24.04.yml"><img src="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/continuous-integration-actors-ubuntu-24.04.yml/badge.svg" alt="Actors Build (Ubuntu 24.04)"></a>
+
+# Unit Tests
+
+Unit tests for Ubuntu 24.04 LTS 64-bit:
+<a href="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/unit-tests-ubuntu-24.04.yml">
+  <img src="https://github.com/magic-lantern-studio/mle-parts/actions/workflows/unit-tests-ubuntu-24.04.yml/badge.svg" alt="Unit Tests Ubuntu 24.04">
+</a>
+
+See [Unit Tests](Unit-Tests) for what the tests check and how to run them.
