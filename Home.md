@@ -6,6 +6,10 @@ This wiki provides user and developer documentation for the Magic Lantern part l
 
 To become familiar with Magic Lantern, begin browsing at [Magic Lantern Documentation](https://github.com/magic-lantern-studio/mle-documentation/wiki/Magic-Lantern-Documentation).
 
+## API Reference
+
+The [API reference](https://magic-lantern-studio.github.io/mle-parts/) describes the public headers of the parts, with one reference for each of the runtime, rehearsal and inventor flavors. It is also available as Unix manual pages.
+
 ## Legacy Documentation [Deprecated]
 
 Legacy documentation can still be found on the SourceForge wiki at:
